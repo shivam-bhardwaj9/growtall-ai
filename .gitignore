@@ -1,0 +1,58 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Expo
+.expo/
+.expo-shared/
+.eas/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build output and local SDK paths
+/android/
+/ios/
+.gradle/
+build/
+**/local.properties
+**/keystore.properties
+**/signing.properties
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+!*.env.example
+.secrets/
+secrets/
+credentials/
+credentials.json
+*-credentials.json
+service-account*.json
+firebase-adminsdk*.json
+.npmrc
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.cer
+*.crt
+*.der
+GoogleService-Info.plist
+google-services.json
+
+# Local/editor and OS files
+*.orig.*
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

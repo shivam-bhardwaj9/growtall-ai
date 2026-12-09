@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "GrowTall AI",
+    "slug": "growtall-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.growtall.ai"
+    },
+    "ios": {
+      "bundleIdentifier": "com.growtall.ai"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8e68f9d0-7f79-4c1f-817a-543533655b17"
+      }
+    },
+    "owner": "shivambhardwaj9"
+  }
+}
